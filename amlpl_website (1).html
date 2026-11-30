@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AMLPL – Abhi Medical Laboratory & Pathology Labs. Diagnostic laboratory information and appointment enquiries.">
+<title>AMLPL | Abhi Medical Laboratory & Pathology Labs</title>
+<style>
+:root{--navy:#12345a;--blue:#087fbd;--cyan:#19a7c9;--pale:#eef8fc;--ink:#243447;--muted:#627487;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 16px #12345a12}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy)}.logo{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-size:17px;letter-spacing:-1px}.brand small{display:block;font-size:10px;letter-spacing:1px;color:var(--muted);font-weight:600}.links{display:flex;gap:24px;font-size:14px;font-weight:700;color:#42566b}.links a:hover{color:var(--blue)}
+.hero{background:linear-gradient(120deg,#eaf7fc,#f7fcff 58%,#e5f4fb);padding:76px 0 68px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.08;color:var(--navy);margin:15px 0}.hero p{font-size:18px;color:#52677a;max-width:610px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 21px;border-radius:10px;font-weight:800;font-size:14px}.primary{background:var(--blue);color:#fff}.secondary{border:1px solid #b8d7e7;color:var(--navy);background:white}.visual{background:white;border-radius:28px;padding:25px;box-shadow:0 22px 55px #17466b18;min-height:300px;display:flex;flex-direction:column;justify-content:center}.cross{width:86px;height:86px;border-radius:24px;background:#e6f7fc;color:var(--blue);display:grid;place-items:center;font-size:54px;margin:0 auto 20px}.visual h3{text-align:center;color:var(--navy);margin:0}.visual p{text-align:center;font-size:14px;margin:8px auto 0;max-width:280px}
+section{padding:68px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 34px}.section-head h2{font-size:32px;color:var(--navy);margin:8px 0}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid #e1edf3;border-radius:17px;padding:24px;background:#fff;box-shadow:0 8px 24px #163c5810}.card .ico{width:44px;height:44px;border-radius:12px;background:var(--pale);display:grid;place-items:center;color:var(--blue);font-size:23px}.card h3{color:var(--navy);margin:15px 0 7px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}
+.alt{background:#f5fafc}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{text-align:center;padding:22px}.num{width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center;margin:auto}.step h3{color:var(--navy);margin:12px 0 5px}.step p{color:var(--muted);font-size:14px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.contact-panel{background:var(--navy);color:#fff;padding:30px;border-radius:20px}.contact-panel h2{margin-top:0}.contact-panel p{color:#d4e5f1}.contact-panel .btn{background:#fff;color:var(--navy);margin-top:10px}.form{border:1px solid #e1edf3;padding:25px;border-radius:20px}.form label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}.form input,.form textarea{width:100%;padding:12px;border:1px solid #cbdce6;border-radius:9px;font:inherit}.form button{border:0;cursor:pointer;margin-top:15px}
+footer{background:#0d2948;color:#d7e7f2;padding:30px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.disclaimer{font-size:11px;color:#9fb6c8;margin-top:12px}
+@media(max-width:760px){.links{gap:12px;font-size:12px}.hero{padding:52px 0}.hero-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:220px}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.nav{flex-wrap:wrap;padding:12px 0}.links{width:100%;justify-content:space-between}.section-head h2{font-size:27px}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.hero h1{font-size:38px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo" aria-label="AMLPL laboratory logo">⚗</span><span>AMLPL<small>ABHI MEDICAL LABORATORY & PATHOLOGY LABS</small></span></a>
+<nav class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#booking">Enquiry</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Diagnostic laboratory</div><h1>Clarity in testing.<br>Confidence in care.</h1>
+<p>Welcome to AMLPL – Abhi Medical Laboratory & Pathology Labs. Explore diagnostic testing information and send an enquiry for appointments or sample collection.</p><p style="font-size:14px;font-weight:700;color:#087fbd">In association with Corporate Diagnostics</p>
+<div class="actions"><a class="btn primary" href="#booking">Request an Appointment</a><a class="btn secondary" href="#services">Explore Services</a></div></div>
+<div class="visual"><div class="cross">✚</div><h3>AMLPL</h3><p>Abhi Medical Laboratory & Pathology Labs<br>Diagnostic services and patient support</p></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we offer</div><h2>Diagnostic services</h2><p>Contact the laboratory to confirm test availability, preparation requirements, sample collection and reporting timelines.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">⌕</div><h3>Clinical Pathology</h3><p>Routine urine, stool and other clinical pathology test enquiries.</p></div>
+<div class="card"><div class="ico">◉</div><h3>Hematology</h3><p>Enquiries for hemogram, ESR and other hematology investigations.</p></div>
+<div class="card"><div class="ico">▦</div><h3>Biochemistry</h3><p>Enquiries for glucose, kidney, liver and lipid profile testing.</p></div>
+<div class="card"><div class="ico">＋</div><h3>Health Check-up Packages</h3><p>Ask about available preventive health packages and test combinations.</p></div>
+<div class="card"><div class="ico">⌂</div><h3>Sample Collection</h3><p>Ask whether home sample collection is available in your area.</p></div>
+<div class="card"><div class="ico">▤</div><h3>Reports & Support</h3><p>Contact the laboratory for report-related assistance and information.</p></div>
+</div></div></section>
+<section class="alt"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple process</div><h2>How to get started</h2><p>Send an enquiry and our team can guide you on the next steps.</p></div>
+<div class="steps"><div class="step"><div class="num">1</div><h3>Send an enquiry</h3><p>Share the test or health package you are interested in.</p></div><div class="step"><div class="num">2</div><h3>Confirm details</h3><p>Confirm availability, price, preparation and collection options directly with the lab.</p></div><div class="step"><div class="num">3</div><h3>Visit or arrange collection</h3><p>Follow the instructions provided by the laboratory team.</p></div></div></div></section>
+<section id="booking"><div class="wrap contact-grid">
+<div><div class="eyebrow">Appointment enquiry</div><h2 style="color:var(--navy);font-size:32px">How can we help you?</h2><p style="color:var(--muted)">Use the form to prepare an enquiry message. It will open WhatsApp once the official laboratory number is added to the website.</p></div>
+<div class="form"><form id="enquiry"><label for="person">Your name</label><input id="person" required placeholder="Enter your name"><label for="phone">Mobile number</label><input id="phone" required inputmode="tel" placeholder="Enter your mobile number"><label for="test">Test / package enquiry</label><input id="test" required placeholder="e.g. CBC, thyroid profile"><label for="message">Message (optional)</label><textarea id="message" rows="3" placeholder="Your message"></textarea><button class="btn primary" type="submit">Prepare WhatsApp Enquiry</button></form><p id="formnote" style="font-size:12px;color:#9b4a35"></p></div>
+</div></section>
+<section class="alt" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Contact AMLPL</h2><p>Connect with AMLPL for diagnostic test enquiries and appointment support.</p></div>
+<div class="cards"><div class="card"><div class="ico">☎</div><h3>Phone / WhatsApp</h3><p><a href="tel:+918247827598">8247827598</a><br><a href="https://wa.me/918247827598" target="_blank" rel="noopener">WhatsApp AMLPL</a></p></div><div class="card"><div class="ico">⌖</div><h3>Location</h3><p>Address to be added</p></div><div class="card"><div class="ico">◷</div><h3>Working hours</h3><p>Contact us to confirm timings</p></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>AMLPL – Abhi Medical Laboratory & Pathology Labs</strong><div class="disclaimer">In association with Corporate Diagnostics. Please confirm service availability and collection arrangements directly with AMLPL.</div></div><div>© <span id="year"></span> AMLPL. All rights reserved.</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiry').addEventListener('submit',function(e){e.preventDefault();const n=document.getElementById('person').value.trim();const p=document.getElementById('phone').value.trim();const t=document.getElementById('test').value.trim();const m=document.getElementById('message').value.trim();const msg=`AMLPL appointment enquiry\\nName: ${n}\\nMobile: ${p}\\nTest/package: ${t}\\nMessage: ${m}`;window.open('https://wa.me/918247827598?text='+encodeURIComponent(msg),'_blank','noopener');});
+</script>
+</body></html>
